@@ -7,3 +7,16 @@
 @media(max-width:650px){.heading-actions{width:100%}.heading-actions button{flex:1;justify-content:center}.editor-card{padding:15px}.note-body-input{min-height:210px}.topic-add input{width:80px}}
 
 .auth-screen{min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#f6f1fb,#fbf9f4)}.auth-card{width:min(100%,420px);background:#fff;border:1px solid #eee8f2;border-radius:22px;padding:34px;box-shadow:0 16px 50px #44335112}.auth-brand{padding:0;margin-bottom:24px}.auth-card h1{font:800 27px Nunito;margin:8px 0}.auth-card>p{font-size:13px;color:#928b99;line-height:1.6;margin:0 0 22px}.auth-card label{display:block;font-size:12px;font-weight:700;color:#62596c;margin:15px 0}.auth-card label input{display:block;width:100%;margin-top:7px;border:1px solid #e8e2ec;border-radius:10px;padding:12px;font:13px 'DM Sans';outline:none}.auth-card label input:focus{border-color:#ad9acb}.auth-submit{width:100%;justify-content:center;margin-top:18px}.auth-submit:disabled{opacity:.6;cursor:wait}.auth-switch{display:block;margin:18px auto 0;border:0;background:transparent;color:#806bb0;font:600 12px 'DM Sans';cursor:pointer}.auth-error{background:#fff0f0;color:#a34e58;padding:10px;border-radius:9px;font-size:12px}.signout-btn{border:1px solid #e8e2ec;background:white;color:#806bb0;border-radius:8px;padding:6px 9px;font:600 11px 'DM Sans';cursor:pointer;margin-left:12px}
+
+/* Controles para editar y eliminar asignaturas y temas */
+.subject-card{position:relative}
+.subject-card .subject-open{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;text-align:left;color:inherit;cursor:pointer}
+.subject-card-actions{position:absolute;top:15px;right:15px;z-index:2;display:flex;gap:6px}
+.mini-action{width:28px;height:28px;display:grid;place-items:center;border:1px solid #ffffffb8;border-radius:8px;background:#ffffffb8;color:#786b8b;cursor:pointer}
+.mini-action:hover{background:#fff}
+.mini-action.danger{color:#b66b72}
+.subject-open .folder-top{padding-right:65px}
+.topic-control{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid #e8e2ed;background:#fff;border-radius:11px}
+.topic-control .topic-tab{border:0}
+.topic-control .mini-action{width:25px;height:25px;border:0;background:#f6f3f9}
+.topic-control .mini-action.danger{color:#b66b72}
