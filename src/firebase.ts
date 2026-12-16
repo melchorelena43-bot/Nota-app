@@ -4,18 +4,15 @@ import { getFirestore } from 'firebase/firestore'
 import { getStorage } from 'firebase/storage'
 
 const config = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  apiKey: 'AIzaSyBl0Sp3BSae5IIsUYZdKigqE918_ryQ0vc',
+  authDomain: 'nota-fdd09.firebaseapp.com',
+  projectId: 'nota-fdd09',
+  storageBucket: 'nota-fdd09.firebasestorage.app',
+  messagingSenderId: '1062280494244',
+  appId: '1:1062280494244:web:7282c1af7018e4afdffa31',
 }
 
-export const firebaseReady = Object.values(config).every(Boolean)
-export const firebaseApp = firebaseReady
-  ? (getApps().length ? getApps()[0] : initializeApp(config))
-  : null
-export const auth = firebaseApp ? getAuth(firebaseApp) : null
-export const db = firebaseApp ? getFirestore(firebaseApp) : null
-export const storage = firebaseApp ? getStorage(firebaseApp) : null
+export const firebaseApp = getApps().length ? getApps()[0] : initializeApp(config)
+export const auth = getAuth(firebaseApp)
+export const db = getFirestore(firebaseApp)
+export const storage = getStorage(firebaseApp)
