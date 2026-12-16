@@ -20,3 +20,9 @@
 .topic-control .topic-tab{border:0}
 .topic-control .mini-action{width:25px;height:25px;border:0;background:#f6f3f9}
 .topic-control .mini-action.danger{color:#b66b72}
+
+/* En el histórico, recuperar y abrir quedan separados de editar y eliminar */
+.history-card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}
+.history-card-actions .secondary-btn{justify-content:center}
+.history-card-actions .restore-btn{background:#fff;border-color:#dcd3e9;color:#75649a}
+@media(max-width:650px){.history-card-actions{gap:7px}.history-card-actions .secondary-btn{flex:1;padding:9px 8px;font-size:11px}}
